@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/markzero-hero.svg" alt="MARKZERO — Build. Create. Innovate." width="100%" />
+<img src="markzero-hero.svg" alt="MARKZERO — Build. Create. Innovate." width="100%" />
 
 <br/>
 
@@ -27,7 +27,7 @@
 
 ---
 
-<img align="right" width="150" src="./assets/markzero-core.svg" alt="Animated MarkZero arc reactor emblem" />
+<img align="right" width="150" src="markzero-core.svg" alt="Animated MarkZero arc reactor emblem" />
 
 ## `01` / THE CORE
 
@@ -127,7 +127,7 @@ Have a product to build, a digital experience to improve, or a brand identity to
 
 <br/><br/>
 
-<img src="./assets/markzero-divider.svg" width="100%" alt="" />
+<img src="markzero-divider.svg" width="100%" alt="" />
 
 **MARKZERO**
 
