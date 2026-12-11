@@ -1,0 +1,49 @@
+<svg width="1200" height="390" viewBox="0 0 1200 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B12"/><stop offset="1" stop-color="#101B2A"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#22D3EE" stop-opacity=".22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67F1FF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#294052" stroke-opacity=".38" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="1200" height="390" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="390" rx="22" fill="url(#grid)"/>
+  <circle cx="920" cy="190" r="250" fill="url(#glow)"/>
+  <path d="M0 315H1200" stroke="#22D3EE" stroke-opacity=".16"/>
+  <path d="M0 74H1200" stroke="#22D3EE" stroke-opacity=".12"/>
+  <g opacity=".5" stroke="#22D3EE" stroke-width="1">
+    <path d="M54 96H270L294 72H420"/><path d="M54 112H218L238 92H322"/>
+    <path d="M1146 282H1000L978 304H850"/><path d="M1146 266H1060L1040 286H980"/>
+  </g>
+  <g transform="translate(918 190)">
+    <circle r="125" stroke="#22D3EE" stroke-opacity=".13" stroke-width="1"/>
+    <circle r="108" stroke="#22D3EE" stroke-opacity=".3" stroke-width="2" stroke-dasharray="4 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="88" stroke="#22D3EE" stroke-opacity=".7" stroke-width="2" stroke-dasharray="68 18 12 18">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="65" stroke="#22D3EE" stroke-width="2" stroke-opacity=".7"/>
+    <circle r="48" fill="#22D3EE" fill-opacity=".08" stroke="url(#cyan)" stroke-width="3">
+      <animate attributeName="r" values="45;49;45" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -35L30 0L0 35L-30 0Z" stroke="#67F1FF" stroke-width="2" fill="#22D3EE" fill-opacity=".12"/>
+    <circle r="15" fill="#22D3EE" opacity=".35" filter="url(#soft)"/>
+    <circle r="7" fill="#B8F8FF"/>
+    <g stroke="#22D3EE" stroke-width="3" stroke-linecap="round">
+      <path d="M0 -126V-111M126 0H111M0 126V111M-126 0H-111"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="78" y="145" fill="#22D3EE" font-size="15" font-weight="700" letter-spacing="5">ENGINEERING THE NEXT</text>
+    <text x="72" y="220" fill="#F4FAFF" font-size="76" font-weight="800" letter-spacing="-3">MARKZERO<tspan fill="#22D3EE">.</tspan></text>
+    <text x="79" y="264" fill="#C3D2DF" font-size="19" letter-spacing="4">BUILD. CREATE. INNOVATE.</text>
+    <text x="80" y="332" fill="#6F879A" font-size="12" letter-spacing="3">SOFTWARE DEVELOPMENT  /  BRAND IDENTITY DESIGN</text>
+  </g>
+  <g fill="#22D3EE" font-family="monospace" font-size="10" opacity=".8">
+    <text x="80" y="42">MZ / CORE SYSTEM</text><text x="1050" y="42">SYS.ONLINE</text>
+    <text x="80" y="370">[ 01 — IDEATE ]</text><text x="1040" y="370">[ 02 — EXECUTE ]</text>
+  </g>
+</svg>

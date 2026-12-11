@@ -1,0 +1,20 @@
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><radialGradient id="g"><stop stop-color="#22D3EE" stop-opacity=".25"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="160" cy="160" r="150" fill="url(#g)"/>
+  <g transform="translate(160 160)">
+    <circle r="126" stroke="#22D3EE" stroke-opacity=".22" stroke-width="2"/>
+    <circle r="110" stroke="#22D3EE" stroke-width="3" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="87" stroke="#22D3EE" stroke-opacity=".9" stroke-width="3" stroke-dasharray="48 13 16 13">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="65" stroke="#22D3EE" stroke-opacity=".55" stroke-width="2"/>
+    <circle r="46" fill="#22D3EE" fill-opacity=".1" stroke="#67F1FF" stroke-width="3">
+      <animate attributeName="r" values="43;47;43" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0 -31L27 0L0 31L-27 0Z" stroke="#67F1FF" stroke-width="2" fill="#22D3EE" fill-opacity=".18"/>
+    <circle r="8" fill="#D9FBFF"/>
+    <g stroke="#22D3EE" stroke-width="4" stroke-linecap="round"><path d="M0 -145V-128M145 0H128M0 145V128M-145 0H-128"/></g>
+  </g>
+</svg>

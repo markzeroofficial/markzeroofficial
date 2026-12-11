@@ -1,0 +1,9 @@
+<svg width="1200" height="34" viewBox="0 0 1200 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0 17H500L520 7H680L700 17H1200" stroke="#22D3EE" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M560 17L580 5H620L640 17L620 29H580L560 17Z" stroke="#22D3EE" stroke-width="1.5" fill="#22D3EE" fill-opacity=".08"/>
+  <circle cx="600" cy="17" r="4" fill="#22D3EE"/>
+  <circle cx="600" cy="17" r="8" stroke="#22D3EE" stroke-opacity=".4">
+    <animate attributeName="r" values="6;12;6" dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".8;.15;.8" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
