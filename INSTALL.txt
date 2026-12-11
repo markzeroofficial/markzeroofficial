@@ -1,0 +1,24 @@
+MARKZERO GITHUB PROFILE
+=======================
+
+Files:
+- README.md
+- assets/markzero-hero.svg
+- assets/markzero-core.svg
+- assets/markzero-divider.svg
+
+INSTALL:
+1. Open https://github.com/markzeroofficial
+2. Create or open the public repository named exactly: markzeroofficial
+3. Put README.md in the repository root.
+4. Upload the assets folder with all three SVG files.
+5. Commit to the default branch.
+
+The README uses relative SVG paths, so keep the assets folder structure unchanged.
+Animated SVG elements and the typing headline depend on GitHub's image rendering and
+the external readme-typing-svg service. If an SVG animation is not animated in a
+particular client, the artwork still displays as a static image.
+
+Optional: Replace the "What We Engineer" text and technology badges if your actual
+service offering or stack changes. The project stats panels populate automatically
+when GitHub's stats services are available.
